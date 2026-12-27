@@ -1,0 +1,438 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+<channel>
+<title>Recent earthquakes around the UK</title>
+<link>http://earthquakes.bgs.ac.uk/</link>
+<description>Recent seismic events recorded by the BGS Seismology team</description>
+<language>en-gb</language>
+<lastBuildDate>Thu, 24 Dec 2026 20:10:02</lastBuildDate>
+<image>
+<title>BGS Logo</title>
+<url>http://www.bgs.ac.uk/images/logos/bgs_c_w_227x50.gif</url>
+<link>http://earthquakes.bgs.ac.uk/</link>
+</image>
+<item>
+<title>UK Earthquake alert : M  2.5 :CYNHEIDRE,CARMARTH, Wed, 23 Dec 2026 18:25:25</title>
+<description>Origin date/time: Wed, 23 Dec 2026 18:25:25 ; Location: CYNHEIDRE,CARMARTH ; Lat/long: 51.744,-4.172 ; Depth: 8 km ; Magnitude:  2.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261223182524.html</link>
+<pubDate>Wed, 23 Dec 2026 18:25:25</pubDate>
+<category>EQUK</category>
+<geo:lat>51.744</geo:lat>
+<geo:long>-4.172</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.5 :ARDVORLICH,STIRLING, Wed, 16 Dec 2026 10:24:12</title>
+<description>Origin date/time: Wed, 16 Dec 2026 10:24:12 ; Location: ARDVORLICH,STIRLING ; Lat/long: 56.380,-4.198 ; Depth: 3 km ; Magnitude:  0.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261216102252.html</link>
+<pubDate>Wed, 16 Dec 2026 10:24:12</pubDate>
+<category>EQUK</category>
+<geo:lat>56.380</geo:lat>
+<geo:long>-4.198</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.6 :NORTH ATLANTIC OCEAN, Mon, 14 Dec 2026 05:20:56</title>
+<description>Origin date/time: Mon, 14 Dec 2026 05:20:56 ; Location: NORTH ATLANTIC OCEAN ; Lat/long: 56.367,-9.853 ; Depth: 33 km ; Magnitude:  1.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261214052040.html</link>
+<pubDate>Mon, 14 Dec 2026 05:20:56</pubDate>
+<category>EQUK</category>
+<geo:lat>56.367</geo:lat>
+<geo:long>-9.853</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.6 :GYRN GOCH,GWYNEDD, Thu, 10 Dec 2026 00:18:42</title>
+<description>Origin date/time: Thu, 10 Dec 2026 00:18:42 ; Location: GYRN GOCH,GWYNEDD ; Lat/long: 53.004,-4.342 ; Depth: 8 km ; Magnitude:  1.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261210001842.html</link>
+<pubDate>Thu, 10 Dec 2026 00:18:42</pubDate>
+<category>EQUK</category>
+<geo:lat>53.004</geo:lat>
+<geo:long>-4.342</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  2.2 :SOUTHERN NORTH SEA, Wed, 09 Dec 2026 08:27:38</title>
+<description>Origin date/time: Wed, 09 Dec 2026 08:27:38 ; Location: SOUTHERN NORTH SEA ; Lat/long: 54.314,-0.263 ; Depth: 12 km ; Magnitude:  2.2</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261209082737.html</link>
+<pubDate>Wed, 09 Dec 2026 08:27:38</pubDate>
+<category>EQUK</category>
+<geo:lat>54.314</geo:lat>
+<geo:long>-0.263</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.8 :DUNBLANE,STIRLING, Mon, 07 Dec 2026 21:21:18</title>
+<description>Origin date/time: Mon, 07 Dec 2026 21:21:18 ; Location: DUNBLANE,STIRLING ; Lat/long: 56.197,-3.899 ; Depth: 9 km ; Magnitude:  0.8</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261207212005.html</link>
+<pubDate>Mon, 07 Dec 2026 21:21:18</pubDate>
+<category>EQUK</category>
+<geo:lat>56.197</geo:lat>
+<geo:long>-3.899</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.4 :INVERARNAN,STIRLING, Sun, 06 Dec 2026 09:45:21</title>
+<description>Origin date/time: Sun, 06 Dec 2026 09:45:21 ; Location: INVERARNAN,STIRLING ; Lat/long: 56.362,-4.816 ; Depth: 3 km ; Magnitude:  1.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261206094359.html</link>
+<pubDate>Sun, 06 Dec 2026 09:45:21</pubDate>
+<category>EQUK</category>
+<geo:lat>56.362</geo:lat>
+<geo:long>-4.816</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.5 :ARNISDALE,HIGHLAND, Sun, 06 Dec 2026 04:46:34</title>
+<description>Origin date/time: Sun, 06 Dec 2026 04:46:34 ; Location: ARNISDALE,HIGHLAND ; Lat/long: 57.157,-5.534 ; Depth: 8 km ; Magnitude:  1.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261206044633.html</link>
+<pubDate>Sun, 06 Dec 2026 04:46:34</pubDate>
+<category>EQUK</category>
+<geo:lat>57.157</geo:lat>
+<geo:long>-5.534</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.3 :SILVERDALE,LANCASHIRE, Sat, 05 Dec 2026 20:58:10</title>
+<description>Origin date/time: Sat, 05 Dec 2026 20:58:10 ; Location: SILVERDALE,LANCASHIRE ; Lat/long: 54.171,-2.826 ; Depth: 3 km ; Magnitude:  1.3</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261205205648.html</link>
+<pubDate>Sat, 05 Dec 2026 20:58:10</pubDate>
+<category>EQUK</category>
+<geo:lat>54.171</geo:lat>
+<geo:long>-2.826</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.4 :STAINMORE,CUMBRIA, Thu, 03 Dec 2026 19:36:55</title>
+<description>Origin date/time: Thu, 03 Dec 2026 19:36:55 ; Location: STAINMORE,CUMBRIA ; Lat/long: 54.510,-2.147 ; Depth: 3 km ; Magnitude:  1.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261203193535.html</link>
+<pubDate>Thu, 03 Dec 2026 19:36:55</pubDate>
+<category>EQUK</category>
+<geo:lat>54.510</geo:lat>
+<geo:long>-2.147</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.4 :MORVERN,HIGHLAND, Thu, 03 Dec 2026 04:36:59</title>
+<description>Origin date/time: Thu, 03 Dec 2026 04:36:59 ; Location: MORVERN,HIGHLAND ; Lat/long: 56.552,-5.769 ; Depth: 8 km ; Magnitude:  1.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261203043659.html</link>
+<pubDate>Thu, 03 Dec 2026 04:36:59</pubDate>
+<category>EQUK</category>
+<geo:lat>56.552</geo:lat>
+<geo:long>-5.769</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.5 :ARDTARAIG,ARGYLL/BUTE, Mon, 30 Nov 2026 06:23:37</title>
+<description>Origin date/time: Mon, 30 Nov 2026 06:23:37 ; Location: ARDTARAIG,ARGYLL/BUTE ; Lat/long: 56.023,-5.107 ; Depth: 15 km ; Magnitude:  0.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261130062232.html</link>
+<pubDate>Mon, 30 Nov 2026 06:23:37</pubDate>
+<category>EQUK</category>
+<geo:lat>56.023</geo:lat>
+<geo:long>-5.107</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.8 :TULLOCH,HIGHLAND, Sun, 29 Nov 2026 16:13:57</title>
+<description>Origin date/time: Sun, 29 Nov 2026 16:13:57 ; Location: TULLOCH,HIGHLAND ; Lat/long: 56.910,-4.651 ; Depth: 7 km ; Magnitude:  0.8</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261129161248.html</link>
+<pubDate>Sun, 29 Nov 2026 16:13:57</pubDate>
+<category>EQUK</category>
+<geo:lat>56.910</geo:lat>
+<geo:long>-4.651</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.8 :ARDESSIE,HIGHLAND, Sat, 28 Nov 2026 21:11:05</title>
+<description>Origin date/time: Sat, 28 Nov 2026 21:11:05 ; Location: ARDESSIE,HIGHLAND ; Lat/long: 57.828,-5.292 ; Depth: 7 km ; Magnitude:  0.8</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261128211050.html</link>
+<pubDate>Sat, 28 Nov 2026 21:11:05</pubDate>
+<category>EQUK</category>
+<geo:lat>57.828</geo:lat>
+<geo:long>-5.292</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.7 :ENSTONE,OXFORDSHIRE, Sat, 28 Nov 2026 18:04:41</title>
+<description>Origin date/time: Sat, 28 Nov 2026 18:04:41 ; Location: ENSTONE,OXFORDSHIRE ; Lat/long: 51.917,-1.472 ; Depth: 6 km ; Magnitude:  0.7</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261128180420.html</link>
+<pubDate>Sat, 28 Nov 2026 18:04:41</pubDate>
+<category>EQUK</category>
+<geo:lat>51.917</geo:lat>
+<geo:long>-1.472</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.1 :CLAGGAN,HIGHLAND, Thu, 26 Nov 2026 20:57:41</title>
+<description>Origin date/time: Thu, 26 Nov 2026 20:57:41 ; Location: CLAGGAN,HIGHLAND ; Lat/long: 56.616,-5.729 ; Depth: 5 km ; Magnitude:  1.1</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261126205639.html</link>
+<pubDate>Thu, 26 Nov 2026 20:57:41</pubDate>
+<category>EQUK</category>
+<geo:lat>56.616</geo:lat>
+<geo:long>-5.729</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.3 :POOLEWE,HIGHLAND, Sun, 22 Nov 2026 18:13:05</title>
+<description>Origin date/time: Sun, 22 Nov 2026 18:13:05 ; Location: POOLEWE,HIGHLAND ; Lat/long: 57.777,-5.442 ; Depth: 8 km ; Magnitude:  1.3</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261122181151.html</link>
+<pubDate>Sun, 22 Nov 2026 18:13:05</pubDate>
+<category>EQUK</category>
+<geo:lat>57.777</geo:lat>
+<geo:long>-5.442</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.3 :LAZONBY,CUMBRIA, Fri, 20 Nov 2026 16:12:33</title>
+<description>Origin date/time: Fri, 20 Nov 2026 16:12:33 ; Location: LAZONBY,CUMBRIA ; Lat/long: 54.749,-2.710 ; Depth: 11 km ; Magnitude:  0.3</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261120161200.html</link>
+<pubDate>Fri, 20 Nov 2026 16:12:33</pubDate>
+<category>EQUK</category>
+<geo:lat>54.749</geo:lat>
+<geo:long>-2.710</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.7 :IRISH SEA, Wed, 18 Nov 2026 16:53:30</title>
+<description>Origin date/time: Wed, 18 Nov 2026 16:53:30 ; Location: IRISH SEA ; Lat/long: 53.611,-4.348 ; Depth: 15 km ; Magnitude:  1.7</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261118165320.html</link>
+<pubDate>Wed, 18 Nov 2026 16:53:30</pubDate>
+<category>EQUK</category>
+<geo:lat>53.611</geo:lat>
+<geo:long>-4.348</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.1 :IRISH SEA, Wed, 18 Nov 2026 11:57:38</title>
+<description>Origin date/time: Wed, 18 Nov 2026 11:57:38 ; Location: IRISH SEA ; Lat/long: 53.441,-4.851 ; Depth: 6 km ; Magnitude:  0.1</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261118115720.html</link>
+<pubDate>Wed, 18 Nov 2026 11:57:38</pubDate>
+<category>EQUK</category>
+<geo:lat>53.441</geo:lat>
+<geo:long>-4.851</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.7 :SILVERDALE,LANCASHIRE, Wed, 18 Nov 2026 00:51:21</title>
+<description>Origin date/time: Wed, 18 Nov 2026 00:51:21 ; Location: SILVERDALE,LANCASHIRE ; Lat/long: 54.165,-2.812 ; Depth: 2 km ; Magnitude:  0.7</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261118005040.html</link>
+<pubDate>Wed, 18 Nov 2026 00:51:21</pubDate>
+<category>EQUK</category>
+<geo:lat>54.165</geo:lat>
+<geo:long>-2.812</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.4 :DEARHAM,CUMBRIA, Tue, 17 Nov 2026 04:21:38</title>
+<description>Origin date/time: Tue, 17 Nov 2026 04:21:38 ; Location: DEARHAM,CUMBRIA ; Lat/long: 54.692,-3.450 ; Depth: 7 km ; Magnitude:  0.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261117041952.html</link>
+<pubDate>Tue, 17 Nov 2026 04:21:38</pubDate>
+<category>EQUK</category>
+<geo:lat>54.692</geo:lat>
+<geo:long>-3.450</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.6 :SHIELDAIG,HIGHLAND, Sun, 15 Nov 2026 19:56:50</title>
+<description>Origin date/time: Sun, 15 Nov 2026 19:56:50 ; Location: SHIELDAIG,HIGHLAND ; Lat/long: 57.517,-5.637 ; Depth: 3 km ; Magnitude:  0.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261115195620.html</link>
+<pubDate>Sun, 15 Nov 2026 19:56:50</pubDate>
+<category>EQUK</category>
+<geo:lat>57.517</geo:lat>
+<geo:long>-5.637</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.2 :IRISH SEA, Sun, 15 Nov 2026 06:30:52</title>
+<description>Origin date/time: Sun, 15 Nov 2026 06:30:52 ; Location: IRISH SEA ; Lat/long: 54.520,-3.986 ; Depth: 8 km ; Magnitude:  0.2</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261115063050.html</link>
+<pubDate>Sun, 15 Nov 2026 06:30:52</pubDate>
+<category>EQUK</category>
+<geo:lat>54.520</geo:lat>
+<geo:long>-3.986</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.3 :IRISH SEA, Sun, 15 Nov 2026 06:30:08</title>
+<description>Origin date/time: Sun, 15 Nov 2026 06:30:08 ; Location: IRISH SEA ; Lat/long: 54.516,-3.989 ; Depth: 8 km ; Magnitude:  0.3</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261115063000.html</link>
+<pubDate>Sun, 15 Nov 2026 06:30:08</pubDate>
+<category>EQUK</category>
+<geo:lat>54.516</geo:lat>
+<geo:long>-3.989</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.4 :IRISH SEA, Sat, 14 Nov 2026 15:44:08</title>
+<description>Origin date/time: Sat, 14 Nov 2026 15:44:08 ; Location: IRISH SEA ; Lat/long: 53.902,-4.848 ; Depth: 11 km ; Magnitude:  0.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261114154350.html</link>
+<pubDate>Sat, 14 Nov 2026 15:44:08</pubDate>
+<category>EQUK</category>
+<geo:lat>53.902</geo:lat>
+<geo:long>-4.848</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.8 :LOCH AFFRIC,HIGHLAND, Thu, 12 Nov 2026 15:34:03</title>
+<description>Origin date/time: Thu, 12 Nov 2026 15:34:03 ; Location: LOCH AFFRIC,HIGHLAND ; Lat/long: 57.237,-5.048 ; Depth: 3 km ; Magnitude:  0.8</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261112153241.html</link>
+<pubDate>Thu, 12 Nov 2026 15:34:03</pubDate>
+<category>EQUK</category>
+<geo:lat>57.237</geo:lat>
+<geo:long>-5.048</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.7 :COLDRIDGE,DEVON, Wed, 11 Nov 2026 17:38:56</title>
+<description>Origin date/time: Wed, 11 Nov 2026 17:38:56 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.854,-3.875 ; Depth: 3 km ; Magnitude:  0.7</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261111173804.html</link>
+<pubDate>Wed, 11 Nov 2026 17:38:56</pubDate>
+<category>EQUK</category>
+<geo:lat>50.854</geo:lat>
+<geo:long>-3.875</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.0 :MANCHESTER,GM, Wed, 11 Nov 2026 16:55:55</title>
+<description>Origin date/time: Wed, 11 Nov 2026 16:55:55 ; Location: MANCHESTER,GM ; Lat/long: 53.509,-2.214 ; Depth: 3 km ; Magnitude:  1.0</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261111165530.html</link>
+<pubDate>Wed, 11 Nov 2026 16:55:55</pubDate>
+<category>EQUK</category>
+<geo:lat>53.509</geo:lat>
+<geo:long>-2.214</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.2 :BEGUILDY,POWYS, Mon, 09 Nov 2026 21:56:30</title>
+<description>Origin date/time: Mon, 09 Nov 2026 21:56:30 ; Location: BEGUILDY,POWYS ; Lat/long: 52.402,-3.175 ; Depth: 9 km ; Magnitude:  0.2</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109215600.html</link>
+<pubDate>Mon, 09 Nov 2026 21:56:30</pubDate>
+<category>EQUK</category>
+<geo:lat>52.402</geo:lat>
+<geo:long>-3.175</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.5 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 16:51:26</title>
+<description>Origin date/time: Mon, 09 Nov 2026 16:51:26 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.838,-3.884 ; Depth: 4 km ; Magnitude:  1.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109165009.html</link>
+<pubDate>Mon, 09 Nov 2026 16:51:26</pubDate>
+<category>EQUK</category>
+<geo:lat>50.838</geo:lat>
+<geo:long>-3.884</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.4 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 16:33:05</title>
+<description>Origin date/time: Mon, 09 Nov 2026 16:33:05 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.840,-3.874 ; Depth: 4 km ; Magnitude:  1.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109163144.html</link>
+<pubDate>Mon, 09 Nov 2026 16:33:05</pubDate>
+<category>EQUK</category>
+<geo:lat>50.840</geo:lat>
+<geo:long>-3.874</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.0 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 15:29:09</title>
+<description>Origin date/time: Mon, 09 Nov 2026 15:29:09 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.838,-3.871 ; Depth: 3 km ; Magnitude:  1.0</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109152900.html</link>
+<pubDate>Mon, 09 Nov 2026 15:29:09</pubDate>
+<category>EQUK</category>
+<geo:lat>50.838</geo:lat>
+<geo:long>-3.871</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.9 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 15:27:48</title>
+<description>Origin date/time: Mon, 09 Nov 2026 15:27:48 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.842,-3.881 ; Depth: 4 km ; Magnitude:  1.9</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109152730.html</link>
+<pubDate>Mon, 09 Nov 2026 15:27:48</pubDate>
+<category>EQUK</category>
+<geo:lat>50.842</geo:lat>
+<geo:long>-3.881</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.1 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 15:13:31</title>
+<description>Origin date/time: Mon, 09 Nov 2026 15:13:31 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.847,-3.887 ; Depth: 4 km ; Magnitude:  1.1</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109151237.html</link>
+<pubDate>Mon, 09 Nov 2026 15:13:31</pubDate>
+<category>EQUK</category>
+<geo:lat>50.847</geo:lat>
+<geo:long>-3.887</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  2.5 :COLDRIDGE,DEVON, Mon, 09 Nov 2026 15:09:44</title>
+<description>Origin date/time: Mon, 09 Nov 2026 15:09:44 ; Location: COLDRIDGE,DEVON ; Lat/long: 50.838,-3.883 ; Depth: 3 km ; Magnitude:  2.5</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109150824.html</link>
+<pubDate>Mon, 09 Nov 2026 15:09:44</pubDate>
+<category>EQUK</category>
+<geo:lat>50.838</geo:lat>
+<geo:long>-3.883</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.0 :IRISH SEA, Mon, 09 Nov 2026 08:51:44</title>
+<description>Origin date/time: Mon, 09 Nov 2026 08:51:44 ; Location: IRISH SEA ; Lat/long: 53.957,-3.306 ; Depth: 3 km ; Magnitude:  1.0</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261109085035.html</link>
+<pubDate>Mon, 09 Nov 2026 08:51:44</pubDate>
+<category>EQUK</category>
+<geo:lat>53.957</geo:lat>
+<geo:long>-3.306</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.4 :ARKLETON,D AND G, Sat, 07 Nov 2026 05:43:16</title>
+<description>Origin date/time: Sat, 07 Nov 2026 05:43:16 ; Location: ARKLETON,D AND G ; Lat/long: 55.210,-2.930 ; Depth: 17 km ; Magnitude:  0.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261107054250.html</link>
+<pubDate>Sat, 07 Nov 2026 05:43:16</pubDate>
+<category>EQUK</category>
+<geo:lat>55.210</geo:lat>
+<geo:long>-2.930</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.4 :LOCH LAIDON,P AND K, Wed, 04 Nov 2026 13:50:44</title>
+<description>Origin date/time: Wed, 04 Nov 2026 13:50:44 ; Location: LOCH LAIDON,P AND K ; Lat/long: 56.604,-4.608 ; Depth: 6 km ; Magnitude:  0.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261104135030.html</link>
+<pubDate>Wed, 04 Nov 2026 13:50:44</pubDate>
+<category>EQUK</category>
+<geo:lat>56.604</geo:lat>
+<geo:long>-4.608</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.6 :LOCH LAIDON,P AND K, Tue, 03 Nov 2026 12:31:30</title>
+<description>Origin date/time: Tue, 03 Nov 2026 12:31:30 ; Location: LOCH LAIDON,P AND K ; Lat/long: 56.615,-4.559 ; Depth: 4 km ; Magnitude:  0.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261103123016.html</link>
+<pubDate>Tue, 03 Nov 2026 12:31:30</pubDate>
+<category>EQUK</category>
+<geo:lat>56.615</geo:lat>
+<geo:long>-4.559</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.8 :STOKE-ON-TRENT,STAFFS, Tue, 03 Nov 2026 07:23:24</title>
+<description>Origin date/time: Tue, 03 Nov 2026 07:23:24 ; Location: STOKE-ON-TRENT,STAFFS ; Lat/long: 53.025,-2.199 ; Depth: 3 km ; Magnitude:  0.8</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261103072203.html</link>
+<pubDate>Tue, 03 Nov 2026 07:23:24</pubDate>
+<category>EQUK</category>
+<geo:lat>53.025</geo:lat>
+<geo:long>-2.199</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.4 :LOCH LAIDON,P AND K, Mon, 02 Nov 2026 09:19:22</title>
+<description>Origin date/time: Mon, 02 Nov 2026 09:19:22 ; Location: LOCH LAIDON,P AND K ; Lat/long: 56.607,-4.612 ; Depth: 6 km ; Magnitude:  0.4</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261102091805.html</link>
+<pubDate>Mon, 02 Nov 2026 09:19:22</pubDate>
+<category>EQUK</category>
+<geo:lat>56.607</geo:lat>
+<geo:long>-4.612</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.3 :GLEN NEVIS,HIGHLAND, Sun, 01 Nov 2026 21:19:34</title>
+<description>Origin date/time: Sun, 01 Nov 2026 21:19:34 ; Location: GLEN NEVIS,HIGHLAND ; Lat/long: 56.765,-5.122 ; Depth: 8 km ; Magnitude:  0.3</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261101211900.html</link>
+<pubDate>Sun, 01 Nov 2026 21:19:34</pubDate>
+<category>EQUK</category>
+<geo:lat>56.765</geo:lat>
+<geo:long>-5.122</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.6 :KILLIN,STIRLING, Sun, 01 Nov 2026 12:20:52</title>
+<description>Origin date/time: Sun, 01 Nov 2026 12:20:52 ; Location: KILLIN,STIRLING ; Lat/long: 56.462,-4.262 ; Depth: 6 km ; Magnitude:  0.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261101121946.html</link>
+<pubDate>Sun, 01 Nov 2026 12:20:52</pubDate>
+<category>EQUK</category>
+<geo:lat>56.462</geo:lat>
+<geo:long>-4.262</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  0.6 :ROYBRIDGE,HIGHLAND, Sat, 31 Oct 2026 10:25:44</title>
+<description>Origin date/time: Sat, 31 Oct 2026 10:25:44 ; Location: ROYBRIDGE,HIGHLAND ; Lat/long: 56.816,-4.875 ; Depth: 3 km ; Magnitude:  0.6</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261031102440.html</link>
+<pubDate>Sat, 31 Oct 2026 10:25:44</pubDate>
+<category>EQUK</category>
+<geo:lat>56.816</geo:lat>
+<geo:long>-4.875</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.2 :SOUTH KYME,LINCS, Thu, 29 Oct 2026 07:16:37</title>
+<description>Origin date/time: Thu, 29 Oct 2026 07:16:37 ; Location: SOUTH KYME,LINCS ; Lat/long: 53.029,-0.192 ; Depth: 17 km ; Magnitude:  1.2</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261029071610.html</link>
+<pubDate>Thu, 29 Oct 2026 07:16:37</pubDate>
+<category>EQUK</category>
+<geo:lat>53.029</geo:lat>
+<geo:long>-0.192</geo:long>
+</item>
+<item>
+<title>UK Earthquake alert : M  1.0 :INGHAM,LINCOLNSHIRE, Mon, 26 Oct 2026 04:24:49</title>
+<description>Origin date/time: Mon, 26 Oct 2026 04:24:49 ; Location: INGHAM,LINCOLNSHIRE ; Lat/long: 53.334,-0.544 ; Depth: 19 km ; Magnitude:  1.0</description>
+<link>http://earthquakes.bgs.ac.uk/earthquakes/recent_events/20261026042430.html</link>
+<pubDate>Mon, 26 Oct 2026 04:24:49</pubDate>
+<category>EQUK</category>
+<geo:lat>53.334</geo:lat>
+<geo:long>-0.544</geo:long>
+</item>
+</channel>
+</rss>
