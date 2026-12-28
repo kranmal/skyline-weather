@@ -10,3 +10,7 @@ local.properties
 *.keystore
 /keith-mockup.png
 /keith-widgets.png
+
+# iOS
+xcuserdata/
+DerivedData/
